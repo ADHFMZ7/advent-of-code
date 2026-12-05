@@ -1,5 +1,4 @@
 import sys
-from bisect import bisect_left
 from functools import reduce
 
 def solve(prog_len, code) -> bool:
@@ -29,7 +28,7 @@ def p1(barcodes):
 
     return res
 
-def p2(grid):
+def p2(barcodes):
 
     barcode = reduce(lambda a,b: a+b, barcodes)
     for ix in range(1, len(barcode)+1):
